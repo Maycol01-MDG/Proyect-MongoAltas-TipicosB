@@ -1,0 +1,8 @@
+# Entorno virtual de Python
+myenv/
+# Archivos de caché de Python
+.myenv/ 
+.myenv
+
+# Archivos secretos de configuración
+.env
